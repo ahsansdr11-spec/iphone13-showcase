@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iPhone 13 — Superpower in Every Frame</title>
+  <meta name="description" content="Interactive 3D showcase and motion graphics experience for iPhone 13 featuring A15 Bionic, Cinematic mode, and Super Retina XDR." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a href="#hero" class="brand-mark" aria-label="iPhone 13 Home">
+        <svg width="18" height="22" viewBox="0 0 18 22" fill="currentColor" aria-hidden="true">
+          <path d="M14.94 11.64c-.02-2.29 1.87-3.39 1.95-3.44-1.06-1.56-2.72-1.77-3.31-1.8-1.41-.14-2.75.83-3.47.83-.72 0-1.83-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.39 0 1.78.74 3 .71 1.24-.02 2.02-1.12 2.78-2.23.88-1.28 1.24-2.52 1.26-2.58-.03-.01-2.41-.93-2.43-3.7zM12.66 4.92c.63-.77 1.06-1.84.94-2.91-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.95 2.81 1.01.08 2.04-.51 2.67-1.27z"/>
+        </svg>
+        <span>iPhone 13</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#studio-3d">3D Studio</a>
+        <a href="#camera">Camera</a>
+        <a href="#chip">A15 Bionic</a>
+        <a href="#display">Display</a>
+        <a href="#reserve">Order</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="sound-toggle" id="sound-toggle" aria-pressed="false" aria-label="Toggle sound and music">
+          <span class="sound-bars" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+          <span class="sound-label">Sound Off</span>
+        </button>
+        <a href="#reserve" class="btn btn-primary btn-sm">Buy</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- SECTION 1: HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img class="hero-video hero-kenburns" src="assets/images/iphone13-green.jpg" alt="iPhone 13 Aerospace-Grade Aluminum" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="wrap hero-content">
+        <p class="hero-spec-line" data-hero-anim>6.1-inch Super Retina XDR · A15 Bionic · Dual 12MP</p>
+        <h1 class="hero-title" data-hero-anim>Your new superpower.</h1>
+        <p class="hero-sub" data-hero-anim>
+          Aerospace-grade flat-edge aluminum, Ceramic Shield front, and a diagonal dual-camera system engineered for low light and Cinematic mode.
+        </p>
+        <div class="hero-cta-row" data-hero-anim>
+          <a href="#studio-3d" class="btn btn-primary" id="hero-explore-btn">Explore 3D Model</a>
+          <button type="button" class="btn btn-ghost" id="watch-film-btn">Watch Film</button>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Scroll to inspect</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE 3D STUDIO -->
+    <section class="studio-section dark-section" id="studio-3d">
+      <div class="wrap studio-grid">
+        <div class="studio-copy">
+          <h2>Precision from every angle.</h2>
+          <p class="lead">
+            Drag to orbit the 3D chassis, switch camera presets, or inspect all six anodized aluminum finishes in real time.
+          </p>
+
+          <div class="control-block">
+            <div class="control-head">
+              <span class="control-title">Finish</span>
+              <span class="control-value" id="finish-name">Midnight</span>
+            </div>
+            <div class="swatch-row" role="radiogroup" aria-label="iPhone 13 finish">
+              <button type="button" class="swatch is-active" data-finish="Midnight" data-hex="#1F2024" data-glow="rgba(75, 92, 120, 0.35)" style="--swatch:#1F2024" aria-label="Midnight" aria-checked="true" role="radio"></button>
+              <button type="button" class="swatch" data-finish="Starlight" data-hex="#FAF7F2" data-glow="rgba(250, 240, 220, 0.25)" style="--swatch:#FAF7F2" aria-label="Starlight" aria-checked="false" role="radio"></button>
+              <button type="button" class="swatch" data-finish="Blue" data-hex="#276787" data-glow="rgba(39, 103, 135, 0.42)" style="--swatch:#276787" aria-label="Blue" aria-checked="false" role="radio"></button>
+              <button type="button" class="swatch" data-finish="Pink" data-hex="#FADDD7" data-glow="rgba(250, 200, 195, 0.35)" style="--swatch:#FADDD7" aria-label="Pink" aria-checked="false" role="radio"></button>
+              <button type="button" class="swatch" data-finish="(PRODUCT)RED" data-hex="#BF0013" data-glow="rgba(191, 0, 19, 0.42)" style="--swatch:#BF0013" aria-label="Product Red" aria-checked="false" role="radio"></button>
+              <button type="button" class="swatch" data-finish="Green" data-hex="#394C38" data-glow="rgba(57, 76, 56, 0.42)" style="--swatch:#394C38" aria-label="Green" aria-checked="false" role="radio"></button>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-head">
+              <span class="control-title">Camera Angle</span>
+              <span class="control-value" id="angle-name">Hero Orbit</span>
+            </div>
+            <div class="pill-row">
+              <button type="button" class="pill-btn is-active" data-angle="hero">Hero Orbit</button>
+              <button type="button" class="pill-btn" data-angle="camera">Camera Bump</button>
+              <button type="button" class="pill-btn" data-angle="edge">Flat Edge</button>
+              <button type="button" class="pill-btn" data-angle="front">Display</button>
+            </div>
+          </div>
+
+          <div class="spec-strip">
+            <div>
+              <strong>146.7 mm</strong>
+              <span>Height</span>
+            </div>
+            <div>
+              <strong>7.65 mm</strong>
+              <span>Profile</span>
+            </div>
+            <div>
+              <strong>174 g</strong>
+              <span>Weight</span>
+            </div>
+            <div>
+              <strong>IP68</strong>
+              <span>6m / 30 min</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="studio-stage">
+          <div class="stage-glow" id="stage-glow"></div>
+          <canvas id="three-canvas" aria-label="Interactive 3D iPhone 13 model"></canvas>
+          <div class="stage-hud">
+            <span class="hud-badge">WebGL 3D · Drag to rotate</span>
+            <button type="button" class="hud-reset" id="reset-orbit-btn">Reset View</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CAMERA & CINEMATIC MODE (LIGHT CONTRAST) -->
+    <section class="camera-section light-section" id="camera">
+      <div class="wrap">
+        <div class="section-header">
+          <h2>A camera system that thinks like a director.</h2>
+          <p class="lead">
+            The diagonal dual-camera architecture fits a 47% larger Wide sensor and sensor-shift optical image stabilization, unlocking Cinematic mode with automatic rack focus.
+          </p>
+        </div>
+
+        <div class="camera-grid">
+          <div class="camera-hardware-card">
+            <div class="device-bezel">
+              <div class="device-notch" aria-hidden="true"></div>
+              <img id="cinematic-video" src="assets/images/iphone13-cinematic.jpg" alt="iPhone 13 Cinematic Mode" />
+              <div class="focus-reticle" id="focus-reticle" aria-hidden="true">
+                <span class="reticle-tag">CINEMATIC · <em id="aperture-readout">f/1.6</em></span>
+              </div>
+            </div>
+
+            <div class="camera-controls-bar">
+              <div class="control-group">
+                <span class="mini-label">Rack Focus</span>
+                <div class="seg-group">
+                  <button type="button" class="seg-btn is-active" data-focus="fore">Subject (f/1.6)</button>
+                  <button type="button" class="seg-btn" data-focus="back">Background (f/2.8)</button>
+                </div>
+              </div>
+              <div class="control-group">
+                <span class="mini-label">Photographic Style</span>
+                <div class="seg-group">
+                  <button type="button" class="seg-btn is-active" data-style="standard">Standard</button>
+                  <button type="button" class="seg-btn" data-style="contrast">Rich Contrast</button>
+                  <button type="button" class="seg-btn" data-style="vibrant">Vibrant</button>
+                  <button type="button" class="seg-btn" data-style="warm">Warm</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="camera-details">
+            <div class="visual-frame">
+              <img src="assets/images/iphone13-design.jpg" alt="iPhone 13 diagonal dual camera system and Super Retina XDR display" loading="lazy" />
+            </div>
+
+            <div class="lens-specs">
+              <div class="lens-item">
+                <h3>12MP Wide Camera</h3>
+                <p>ƒ/1.6 aperture, 1.7µm pixels, 100% Focus Pixels, and sensor-shift OIS for sharp handheld night shots.</p>
+              </div>
+              <div class="lens-item">
+                <h3>12MP Ultra Wide</h3>
+                <p>ƒ/2.4 aperture and 120° field of view capturing four times more scene in tight spaces.</p>
+              </div>
+              <div class="lens-item">
+                <h3>Dolby Vision HDR</h3>
+                <p>Record, edit, and share 4K video at up to 60 fps with 10-bit color depth directly on device.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: A15 BIONIC SILICON -->
+    <section class="chip-section dark-section" id="chip">
+      <div class="wrap chip-grid">
+        <div class="chip-visual-col">
+          <div class="chip-card">
+            <img src="assets/images/apple-a15.jpg" alt="Apple A15 Bionic silicon package" loading="lazy" />
+            <svg class="chip-pulses" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+              <path class="pulse-path" d="M40 200 H130 M270 200 H360 M200 40 V130 M200 270 V360" stroke="#0071E3" stroke-width="2" stroke-linecap="round"/>
+              <circle class="pulse-dot" cx="130" cy="200" r="4" fill="#38BDF8"/>
+              <circle class="pulse-dot" cx="270" cy="200" r="4" fill="#38BDF8"/>
+              <circle class="pulse-dot" cx="200" cy="130" r="4" fill="#38BDF8"/>
+              <circle class="pulse-dot" cx="200" cy="270" r="4" fill="#38BDF8"/>
+            </svg>
+          </div>
+          <div class="chip-video-strip">
+            <img src="assets/images/iphone13-design.jpg" alt="iPhone 13 dual-camera and A15 computational photography" />
+          </div>
+        </div>
+
+        <div class="chip-copy-col">
+          <h2>A15 Bionic. Pure velocity in 5 nanometers.</h2>
+          <p class="lead">
+            Fifteen billion transistors power Cinematic mode, Photographic Styles, and console-grade Metal graphics while stretching battery life by up to 2.5 hours.
+          </p>
+
+          <div class="arch-tabs" role="tablist" aria-label="A15 Bionic subsystems">
+            <button type="button" class="arch-tab is-active" role="tab" aria-selected="true" data-arch="cpu">6-Core CPU</button>
+            <button type="button" class="arch-tab" role="tab" aria-selected="false" data-arch="gpu">4-Core GPU</button>
+            <button type="button" class="arch-tab" role="tab" aria-selected="false" data-arch="neural">16-Core Neural</button>
+          </div>
+
+          <div class="telemetry-panel" id="telemetry-panel">
+            <div class="telemetry-metric">
+              <span class="metric-number" id="arch-number">+50%</span>
+              <span class="metric-label" id="arch-label">Faster CPU vs. competition</span>
+            </div>
+            <p class="telemetry-desc" id="arch-desc">
+              Two high-performance cores tackle demanding computational photography and 4K Dolby Vision encoding, while four efficiency cores handle everyday tasks at minimal draw.
+            </p>
+            <div class="bar-track">
+              <div class="bar-fill" id="arch-bar" style="width: 92%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SUPER RETINA XDR & DISPLAY -->
+    <section class="display-section light-section" id="display">
+      <div class="wrap">
+        <div class="display-top">
+          <div class="display-copy">
+            <h2>Super Retina XDR. Brighter in every ray.</h2>
+            <p class="lead">
+              Custom OLED pixels deliver 28% brighter outdoor viewing at 800 nits typical, peaking at 1,200 nits for HDR highlights and true blacks.
+            </p>
+
+            <div class="brightness-control">
+              <div class="control-head">
+                <label for="nits-slider" class="control-title">Simulate OLED Luminance</label>
+                <span class="control-value" id="nits-readout">800 nits (Typical)</span>
+              </div>
+              <input type="range" id="nits-slider" min="400" max="1200" step="50" value="800" />
+              <div class="range-marks">
+                <span>400 nits</span>
+                <span>800 nits Outdoor</span>
+                <span>1,200 nits HDR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="display-showcase" id="display-showcase">
+            <img src="assets/images/iphone13-green.jpg" alt="iPhone 13 Super Retina XDR OLED display side profile" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CONFIGURATOR & RESERVE -->
+    <section class="reserve-section dark-section" id="reserve">
+      <div class="wrap reserve-grid">
+        <div class="reserve-preview">
+          <img src="assets/images/iphone13-colors.jpg" alt="iPhone 13 lineup in five official colors" loading="lazy" />
+          <div class="summary-pill">
+            <span id="summary-selection">iPhone 13 · Midnight · 128GB</span>
+            <strong id="summary-price">$599</strong>
+          </div>
+        </div>
+
+        <div class="reserve-config">
+          <h2>Make it yours.</h2>
+          <p class="lead">Select your finish and capacity to calculate instant pricing and reserve your unit.</p>
+
+          <div class="config-group">
+            <span class="control-title">1. Storage Capacity</span>
+            <div class="storage-grid">
+              <button type="button" class="storage-card is-active" data-gb="128GB" data-price="599">
+                <strong>128GB</strong>
+                <span>$599</span>
+              </button>
+              <button type="button" class="storage-card" data-gb="256GB" data-price="699">
+                <strong>256GB</strong>
+                <span>$699</span>
+              </button>
+              <button type="button" class="storage-card" data-gb="512GB" data-price="899">
+                <strong>512GB</strong>
+                <span>$899</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="config-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="reserve-btn">Reserve iPhone 13</button>
+          </div>
+
+          <div class="reserve-toast" id="reserve-toast" role="status" aria-live="polite" hidden>
+            <strong>Reservation Ready</strong> — <span id="toast-detail">iPhone 13 Midnight (128GB) queued for pickup.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>iPhone 13 Motion Graphics Showcase · Built with Three.js, GSAP &amp; Web Audio</p>
+      <p class="credits">Assets: Apple Newsroom photography, Wikimedia A15 silicon, Mixkit SFX &amp; electronic score, open-source glTF chassis.</p>
+    </div>
+  </footer>
+
+  <!-- FILM MODAL -->
+  <div class="film-modal" id="film-modal" role="dialog" aria-modal="true" aria-label="iPhone 13 Product Film" hidden>
+    <div class="film-backdrop" id="film-backdrop"></div>
+    <div class="film-dialog">
+      <button type="button" class="film-close" id="film-close" aria-label="Close film">Close</button>
+      <video id="modal-video" controls playsinline>
+        <source src="assets/videos/frame.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </div>
+
+  <!-- AUDIO ASSETS -->
+  <audio id="bgm-audio" loop preload="auto" src="assets/audio/bgm-electronic.mp3"></audio>
+  <audio id="sfx-click" preload="auto" src="assets/audio/sfx-click.mp3"></audio>
+  <audio id="sfx-select" preload="auto" src="assets/audio/sfx-select.mp3"></audio>
+  <audio id="sfx-whoosh" preload="auto" src="assets/audio/sfx-whoosh.mp3"></audio>
+
+  <script src="assets/vendor/three.min.js"></script>
+  <script src="assets/vendor/GLTFLoader.js"></script>
+  <script src="assets/vendor/OrbitControls.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
